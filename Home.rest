@@ -18,7 +18,8 @@ Dependencies
 
 * Boost C++ libraries
 * Install SoapySDR: https://github.com/pothosware/SoapySDR/wiki
-* Hardware drivers (depends on your device)
+* Hardware drivers for every device that you want to use
+  * http://sdr.osmocom.org/trac/wiki/GrOsmoSDR
 
 **Note:** Even though we are based off of gr-osmosdr, GNU Radio is not a dependency.
 
