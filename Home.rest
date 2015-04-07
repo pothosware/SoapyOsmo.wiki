@@ -23,11 +23,18 @@ Dependencies
 
 **Note:** Even though we are based off of gr-osmosdr, GNU Radio is not a dependency.
 
+
+Recommended apt-get install instructions for Ubuntu:
+::
+
+    sudo apt-get install cmake g++ libboost-dev
+
 ^^^^^^^^^^^^^^^^^^^^^^^
 Building SoapyOsmo
 ^^^^^^^^^^^^^^^^^^^^^^^
 
-The build system should be able to locate boost and SoapySDR development files on your system, and build and install the plugin modules.
+The CMake build system will locate boost and SoapySDR development files on your system.
+Plugin modules will be built for every supported device to which a hardware driver can be located.
 
 ::
 
