@@ -27,7 +27,7 @@ Dependencies
 Recommended apt-get install instructions for Ubuntu:
 ::
 
-    sudo apt-get install libboost-dev
+    sudo apt-get install libboost-all-dev
 
 ^^^^^^^^^^^^^^^^^^^^^^^
 Building SoapyOsmo
