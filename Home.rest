@@ -19,6 +19,8 @@ To use SoapyOsmo for Blade RF support, configure with -DUSE_OSMO_BLADERF=ON
 
 .. _`BladeRF support module`: https://github.com/pothosware/SoapyBladeRF/wiki
 
+.. contents:: SoapyOsmo table of contents
+
 ^^^^^^^^^^^^^^^^^^^^^^^
 Installers
 ^^^^^^^^^^^^^^^^^^^^^^^
