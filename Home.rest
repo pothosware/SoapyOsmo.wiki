@@ -5,6 +5,7 @@ Soapy plugins for OsmoSDR devices
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/SoapyOsmo/images/soapy_sdr_osmo_logo.png
 
 This is a plugin module for Soapy SDR for various gr-osmosdr supported devices.
+In addition, Soapy SDR devices can be used from the `gr-osmosdr interface`_ when gr-osmosdr is compiled with Soapy SDR support.
 The following devices can be used from the SoapySDR API and software that supports SoapySDR:
 
 * rtl dongle
@@ -18,6 +19,7 @@ The following devices can be used from the SoapySDR API and software that suppor
 To use SoapyOsmo for Blade RF support, configure with -DUSE_OSMO_BLADERF=ON
 
 .. _`BladeRF support module`: https://github.com/pothosware/SoapyBladeRF/wiki
+.. _`gr-osmosdr interface`: http://sdr.osmocom.org/trac/wiki/GrOsmoSDR
 
 .. contents:: SoapyOsmo table of contents
 
@@ -103,3 +105,13 @@ In this example, lets use the --probe option to print information about the RTL 
         RF freq range: [24, 1766] MHz
         CORR freq range:  MHz
       Sample rates: [0.25, 2.56] MHz
+
+^^^^^^^^^^^^^^^^^^^^^^^
+Using gr-osmosdr
+^^^^^^^^^^^^^^^^^^^^^^^
+
+Soapy SDR devices can also be used from the `gr-osmosdr interface`_.
+This allows any device with a Soapy SDR plugin to be usable
+as a GNU Radio block or in an application that uses gr-osmosdr.
+Simply install Soapy SDR before configuring gr-osmosdr,
+Soapy SDR should be one of the configured components.
