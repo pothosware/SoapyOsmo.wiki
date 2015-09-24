@@ -8,7 +8,7 @@ This is a plugin module for Soapy SDR for various gr-osmosdr supported devices.
 In addition, Soapy SDR devices can be used from the `gr-osmosdr interface`_ when gr-osmosdr is compiled with Soapy SDR support.
 The following devices can be used from the SoapySDR API and software that supports SoapySDR:
 
-* rtl dongle
+* rtl dongle -- soon
 * miri sdr
 * hackrf
 * bladerf -- deprecated
@@ -18,7 +18,10 @@ The following devices can be used from the SoapySDR API and software that suppor
 **Note:** Blade RF support is now available through the `BladeRF support module`_.
 To use SoapyOsmo for Blade RF support, configure with -DUSE_OSMO_BLADERF=ON
 
+**Note:** official RTL-SDR support will soon be supported through the `RTL-SDR support module`_.
+
 .. _`BladeRF support module`: https://github.com/pothosware/SoapyBladeRF/wiki
+.. _`RTL-SDR support module`: https://github.com/pothosware/SoapyRTLSDR/wiki
 .. _`gr-osmosdr interface`: http://sdr.osmocom.org/trac/wiki/GrOsmoSDR
 
 .. contents:: SoapyOsmo table of contents
