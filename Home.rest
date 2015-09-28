@@ -11,19 +11,19 @@ The following devices can be used from the SoapySDR API and software that suppor
 +------------+-------------------------------------+------------------------------------------+
 | Device     | Status                              | Notes                                    |
 +============+=====================================+==========================================+
-| RTL-SDR    | Use `RTL-SDR support module`_       | Disable build with -DENABLE_RTL=OFF      |
+| RTL-SDR    | Use `RTL-SDR support module`_       | Disable with -DENABLE_RTL=OFF            |
 +------------+-------------------------------------+------------------------------------------+
-| miri sdr   | Supported through SoapyOsmo         |                                          |
+| MiriSDR    | Supported through SoapyOsmo         |                                          |
 +------------+-------------------------------------+------------------------------------------+
-| Hack RF    | Use `Hack RF support module`_       | Disable build with -DENABLE_HACKRF=OFF   |
+| HackRF     | Use `Hack RF support module`_       | Disable with -DENABLE_HACKRF=OFF         |
 +------------+-------------------------------------+------------------------------------------+
-| Blade RF   | Use `Blade RF support module`_      | Enable build with -DUSE_OSMO_BLADERF=ON  |
+| BladeRF    | Use `Blade RF support module`_      | Enable with -DUSE_OSMO_BLADERF=ON        |
 +------------+-------------------------------------+------------------------------------------+
-| RF Space   | Supported through SoapyOsmo         |                                          |
+| RFSpace    | Supported through SoapyOsmo         |                                          |
 +------------+-------------------------------------+------------------------------------------+
 | Airspy     | Supported through SoapyOsmo         |                                          |
 +------------+-------------------------------------+------------------------------------------+
-| SDR Play   | Use `SDR Play support module`_      | Not available in SoapyOsmo               |
+| SDRPlay    | Use `SDR Play support module`_      | Not available in SoapyOsmo               |
 +------------+-------------------------------------+------------------------------------------+
 
 .. _`Blade RF support module`: https://github.com/pothosware/SoapyBladeRF/wiki
