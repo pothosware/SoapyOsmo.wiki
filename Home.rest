@@ -8,12 +8,12 @@ This is a plugin module for Soapy SDR for various gr-osmosdr supported devices.
 In addition, Soapy SDR devices can be used from the `gr-osmosdr interface`_ when gr-osmosdr is compiled with Soapy SDR support.
 The following devices can be used from the SoapySDR API and software that supports SoapySDR:
 
-* rtl dongle -- official RTL-SDR support will soon be supported through the `RTL-SDR support module`_.
 * miri sdr
-* hackrf -- official Hack RF support will soon be supported through the `Hack RF support module`_.
-* bladerf -- Blade RF support is now available through the `BladeRF support module`_. To use SoapyOsmo for Blade RF support, configure with -DUSE_OSMO_BLADERF=ON
 * rfspace
 * airspy
+* rtl dongle -- official RTL-SDR support will soon be supported through the `RTL-SDR support module`_.
+* hackrf -- official Hack RF support will soon be supported through the `Hack RF support module`_.
+* bladerf -- Blade RF support is now available through the `BladeRF support module`_. To use SoapyOsmo for Blade RF support, configure with -DUSE_OSMO_BLADERF=ON
 
 .. _`BladeRF support module`: https://github.com/pothosware/SoapyBladeRF/wiki
 .. _`RTL-SDR support module`: https://github.com/pothosware/SoapyRTLSDR/wiki
