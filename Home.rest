@@ -8,20 +8,28 @@ This is a plugin module for Soapy SDR for various gr-osmosdr supported devices.
 In addition, Soapy SDR devices can be used from the `gr-osmosdr interface`_ when gr-osmosdr is compiled with Soapy SDR support.
 The following devices can be used from the SoapySDR API and software that supports SoapySDR:
 
-* **miri sdr**
-* **rfspace**
-* **airspy**
++------------+-------------------------------------+------------------------------------------+
+| Device     | Status                              | Notes                                    |
++============+=====================================+==========================================+
+| RTL-SDR    | Use `RTL-SDR support module`_       | Disable build with -DENABLE_RTL=OFF      |
++------------+-------------------------------------+------------------------------------------+
+| miri sdr   | Supported through SoapyOsmo         |                                          |
++------------+-------------------------------------+------------------------------------------+
+| Hack RF    | Use `Hack RF support module`_       | Disable build with -DENABLE_HACKRF=OFF   |
++------------+-------------------------------------+------------------------------------------+
+| Blade RF   | Use `Blade RF support module`_      | Enable build with -DUSE_OSMO_BLADERF=ON  |
++------------+-------------------------------------+------------------------------------------+
+| RF Space   | Supported through SoapyOsmo         |                                          |
++------------+-------------------------------------+------------------------------------------+
+| Airspy     | Supported through SoapyOsmo         |                                          |
++------------+-------------------------------------+------------------------------------------+
+| SDR Play   | Use `SDR Play support module`_      | Not available in SoapyOsmo               |
++------------+-------------------------------------+------------------------------------------+
 
-Pothosware now hosts independent modules for the following devices,
-their support through SoapyOsmo should be considered deprecated:
-
-* **rtl dongle** -- official RTL-SDR support will soon be supported through the `RTL-SDR support module`_.
-* **hackrf** -- official Hack RF support will soon be supported through the `Hack RF support module`_.
-* **bladerf** -- Blade RF support is now available through the `BladeRF support module`_. To use SoapyOsmo for Blade RF support, configure with -DUSE_OSMO_BLADERF=ON
-
-.. _`BladeRF support module`: https://github.com/pothosware/SoapyBladeRF/wiki
+.. _`Blade RF support module`: https://github.com/pothosware/SoapyBladeRF/wiki
 .. _`RTL-SDR support module`: https://github.com/pothosware/SoapyRTLSDR/wiki
 .. _`Hack RF support module`: https://github.com/pothosware/SoapyHackRF/wiki
+.. _`SDR Play support module`: https://github.com/pothosware/SoapySDRPlay/wiki
 .. _`gr-osmosdr interface`: http://sdr.osmocom.org/trac/wiki/GrOsmoSDR
 
 .. contents:: SoapyOsmo table of contents
