@@ -10,7 +10,7 @@ The following devices can be used from the SoapySDR API and software that suppor
 
 * rtl dongle -- soon
 * miri sdr
-* hackrf
+* hackrf -- deprecated
 * bladerf -- deprecated
 * rfspace
 * airspy
@@ -20,8 +20,11 @@ To use SoapyOsmo for Blade RF support, configure with -DUSE_OSMO_BLADERF=ON
 
 **Note:** official RTL-SDR support will soon be supported through the `RTL-SDR support module`_.
 
+**Note:** official Hack RF support will soon be supported through the `Hack RF support module`_.
+
 .. _`BladeRF support module`: https://github.com/pothosware/SoapyBladeRF/wiki
 .. _`RTL-SDR support module`: https://github.com/pothosware/SoapyRTLSDR/wiki
+.. _`Hack RF support module`: https://github.com/pothosware/SoapyHackRF/wiki
 .. _`gr-osmosdr interface`: http://sdr.osmocom.org/trac/wiki/GrOsmoSDR
 
 .. contents:: SoapyOsmo table of contents
