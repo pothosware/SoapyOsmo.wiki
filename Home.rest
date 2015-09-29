@@ -57,7 +57,13 @@ Dependencies
 Recommended apt-get install instructions for Ubuntu:
 ::
 
+    sudo add-apt-repository -y ppa:myriadrf/drivers
+    sudo apt-get update
+
     sudo apt-get install libboost-all-dev
+    sudo apt-get install osmo-sdr libosmosdr-dev
+    sudo apt-get install miri-sdr libmirisdr-dev
+    sudo apt-get install airspy libairspy-dev
 
 ^^^^^^^^^^^^^^^^^^^^^^^
 Building SoapyOsmo
