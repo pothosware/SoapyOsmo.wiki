@@ -24,7 +24,7 @@ The following devices can be used from the SoapySDR API and software that suppor
 | Airspy     | airspy     | Supported through SoapyOsmo     |                                   |
 +------------+------------+---------------------------------+-----------------------------------+
 | SDRPlay    | sdrplay    | Use `SDR Play support module`_  | Not available in SoapyOsmo        |
-+-----------+-------------+---------------------------------+-----------------------------------+
++------------+------------+---------------------------------+-----------------------------------+
 
 .. _`Blade RF support module`: https://github.com/pothosware/SoapyBladeRF/wiki
 .. _`RTL-SDR support module`: https://github.com/pothosware/SoapyRTLSDR/wiki
