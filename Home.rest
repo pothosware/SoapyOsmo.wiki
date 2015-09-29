@@ -11,6 +11,8 @@ The following devices can be used from the SoapySDR API and software that suppor
 +------------+------------+---------------------------------+-----------------------------------+
 | Device     | Key        | Support status                  | CMake configuration notes         |
 +============+============+=================================+===================================+
+| Osmo-SDR   | osmosdr    | Supported through SoapyOsmo     |                                   |
++------------+------------+---------------------------------+-----------------------------------+
 | RTL-SDR    | rtl        | Use `RTL-SDR support module`_   | Enable with -DUSE_OSMO_RTLSDR=ON  |
 +------------+------------+---------------------------------+-----------------------------------+
 | MiriSDR    | miri       | Supported through SoapyOsmo     |                                   |
