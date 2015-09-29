@@ -9,7 +9,7 @@ In addition, Soapy SDR devices can be used from the `gr-osmosdr interface`_ when
 The following devices can be used from the SoapySDR API and software that supports SoapySDR:
 
 +------------+------------+---------------------------------+-----------------------------------+
-| Device     | Driver key | Status                          | CMake configuratio notes          |
+| Device     | Driver key | Support status                  | CMake configuration notes         |
 +============+============+=================================+===================================+
 | RTL-SDR    | rtl        | Use `RTL-SDR support module`_   | Enable with -DUSE_OSMO_RTLSDR=ON  |
 +------------+------------+---------------------------------+-----------------------------------+
