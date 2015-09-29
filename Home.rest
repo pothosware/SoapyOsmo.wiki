@@ -11,7 +11,7 @@ The following devices can be used from the SoapySDR API and software that suppor
 +------------+---------------------------------+-----------------------------------+
 | Device     | Status                          | Notes                             |
 +============+=================================+===================================+
-| RTL-SDR    | Use `RTL-SDR support module`_   | Disable with -DENABLE_RTL=OFF     |
+| RTL-SDR    | Use `RTL-SDR support module`_   | Enable with -DUSE_OSMO_RTLSDR=ON  |
 +------------+---------------------------------+-----------------------------------+
 | MiriSDR    | Supported through SoapyOsmo     |                                   |
 +------------+---------------------------------+-----------------------------------+
