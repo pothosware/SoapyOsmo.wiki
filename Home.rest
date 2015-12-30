@@ -8,30 +8,33 @@ This is a plugin module for Soapy SDR for various gr-osmosdr supported devices.
 In addition, Soapy SDR devices can be used from the `gr-osmosdr interface`_ when gr-osmosdr is compiled with Soapy SDR support.
 The following devices can be used from the SoapySDR API and software that supports SoapySDR:
 
-+------------+------------+---------------------------------+-----------------------------------+
-| Device     | Key        | Support status                  | CMake configuration notes         |
-+============+============+=================================+===================================+
-| Osmo-SDR   | osmosdr    | Supported through SoapyOsmo     |                                   |
-+------------+------------+---------------------------------+-----------------------------------+
-| RTL-SDR    | rtl        | Use `RTL-SDR support module`_   | Enable with -DUSE_OSMO_RTLSDR=ON  |
-+------------+------------+---------------------------------+-----------------------------------+
-| MiriSDR    | miri       | Supported through SoapyOsmo     |                                   |
-+------------+------------+---------------------------------+-----------------------------------+
-| HackRF     | hackrf     | Use `Hack RF support module`_   | Enable with -DUSE_OSMO_HACKRF=ON  |
-+------------+------------+---------------------------------+-----------------------------------+
-| BladeRF    | bladerf    | Use `Blade RF support module`_  | Enable with -DUSE_OSMO_BLADERF=ON |
-+------------+------------+---------------------------------+-----------------------------------+
-| RFSpace    | rfspace    | Supported through SoapyOsmo     |                                   |
-+------------+------------+---------------------------------+-----------------------------------+
-| Airspy     | airspy     | Supported through SoapyOsmo     |                                   |
-+------------+------------+---------------------------------+-----------------------------------+
-| SDRPlay    | sdrplay    | Use `SDR Play support module`_  | Not available in SoapyOsmo        |
-+------------+------------+---------------------------------+-----------------------------------+
++------------+------------+---------------------------------+------------------------------------+
+| Device     | Key        | Support status                  | CMake configuration notes          |
++============+============+=================================+====================================+
+| Osmo-SDR   | osmosdr    | Supported through SoapyOsmo     |                                    |
++------------+------------+---------------------------------+------------------------------------+
+| RTL-SDR    | rtl        | Use `RTL-SDR support module`_   | Enable with -DUSE_OSMO_RTLSDR=ON   |
++------------+------------+---------------------------------+------------------------------------+
+| MiriSDR    | miri       | Supported through SoapyOsmo     |                                    |
++------------+------------+---------------------------------+------------------------------------+
+| HackRF     | hackrf     | Use `Hack RF support module`_   | Enable with -DUSE_OSMO_HACKRF=ON   |
++------------+------------+---------------------------------+------------------------------------+
+| BladeRF    | bladerf    | Use `Blade RF support module`_  | Enable with -DUSE_OSMO_BLADERF=ON  |
++------------+------------+---------------------------------+------------------------------------+
+| RFSpace    | rfspace    | Supported through SoapyOsmo     |                                    |
++------------+------------+---------------------------------+------------------------------------+
+| Airspy     | airspy     | Supported through SoapyOsmo     |                                    |
++------------+------------+---------------------------------+------------------------------------+
+| SDRPlay    | sdrplay    | Use `SDR Play support module`_  | Not available in SoapyOsmo         |
++------------+------------+---------------------------------+------------------------------------+
+| RedPitaya  | redpitaya  | Use `Red Pitaya support module`_| Enable with -DUSE_OSMO_REDPITAYA=ON|
++------------+------------+---------------------------------+------------------------------------+
 
 .. _`Blade RF support module`: https://github.com/pothosware/SoapyBladeRF/wiki
 .. _`RTL-SDR support module`: https://github.com/pothosware/SoapyRTLSDR/wiki
 .. _`Hack RF support module`: https://github.com/pothosware/SoapyHackRF/wiki
 .. _`SDR Play support module`: https://github.com/pothosware/SoapySDRPlay/wiki
+.. _`Red Pitaya support module`: https://github.com/pothosware/SoapyRedPItaya/wiki
 .. _`gr-osmosdr interface`: http://sdr.osmocom.org/trac/wiki/GrOsmoSDR
 
 .. contents:: SoapyOsmo table of contents
