@@ -23,7 +23,7 @@ The following devices can be used from the SoapySDR API and software that suppor
 +------------+------------+---------------------------------+------------------------------------+
 | RFSpace    | rfspace    | Supported through SoapyOsmo     |                                    |
 +------------+------------+---------------------------------+------------------------------------+
-| Airspy     | airspy     | Supported through SoapyOsmo     |                                    |
+| Airspy     | airspy     | Use `Airspy support module`_    | Enable with -DUSE_OSMO_AIRSPY=ON   |
 +------------+------------+---------------------------------+------------------------------------+
 | SDRPlay    | sdrplay    | Use `SDR Play support module`_  | Not available in SoapyOsmo         |
 +------------+------------+---------------------------------+------------------------------------+
@@ -37,6 +37,7 @@ The following devices can be used from the SoapySDR API and software that suppor
 .. _`Hack RF support module`: https://github.com/pothosware/SoapyHackRF/wiki
 .. _`SDR Play support module`: https://github.com/pothosware/SoapySDRPlay/wiki
 .. _`Red Pitaya support module`: https://github.com/pothosware/SoapyRedPitaya/wiki
+.. _`Airspy support module`: https://github.com/pothosware/SoapyAirspy/wiki
 .. _`Audio support module`: https://github.com/pothosware/SoapyAudio/wiki
 .. _`gr-osmosdr interface`: http://sdr.osmocom.org/trac/wiki/GrOsmoSDR
 
