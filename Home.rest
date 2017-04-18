@@ -31,6 +31,8 @@ The following devices can be used from the SoapySDR API and software that suppor
 +------------+------------+---------------------------------+------------------------------------+
 | FunCube    | fcd        | Use `Audio support module`_     | Not available in SoapyOsmo         |
 +------------+------------+---------------------------------+------------------------------------+
+| FreeRSP    | freesrp    | Supported through SoapyOsmo     |                                    |
++------------+------------+---------------------------------+------------------------------------+
 
 .. _`Blade RF support module`: https://github.com/pothosware/SoapyBladeRF/wiki
 .. _`RTL-SDR support module`: https://github.com/pothosware/SoapyRTLSDR/wiki
