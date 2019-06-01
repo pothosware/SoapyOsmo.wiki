@@ -21,7 +21,7 @@ The following devices can be used from the SoapySDR API and software that suppor
 +------------+------------+---------------------------------+------------------------------------+
 | BladeRF    | bladerf    | Use `Blade RF support module`_  | Enable with -DUSE_OSMO_BLADERF=ON  |
 +------------+------------+---------------------------------+------------------------------------+
-| RFSpace    | rfspace    | Supported through SoapyOsmo     |                                    |
+| RFSpace    | rfspace    | Use `Net SDR support module`_   | Enable with -DUSE_OSMO_RFSPACE=ON  |
 +------------+------------+---------------------------------+------------------------------------+
 | Airspy     | airspy     | Use `Airspy support module`_    | Enable with -DUSE_OSMO_AIRSPY=ON   |
 +------------+------------+---------------------------------+------------------------------------+
@@ -41,6 +41,7 @@ The following devices can be used from the SoapySDR API and software that suppor
 .. _`Red Pitaya support module`: https://github.com/pothosware/SoapyRedPitaya/wiki
 .. _`Airspy support module`: https://github.com/pothosware/SoapyAirspy/wiki
 .. _`Audio support module`: https://github.com/pothosware/SoapyAudio/wiki
+.. _`Net SDR support module`: https://github.com/pothosware/SoapyNetSDR/wiki
 .. _`gr-osmosdr interface`: http://sdr.osmocom.org/trac/wiki/GrOsmoSDR
 
 .. contents:: SoapyOsmo table of contents
